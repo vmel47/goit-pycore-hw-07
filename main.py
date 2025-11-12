@@ -11,6 +11,7 @@ from bot import (
 from utils import parse_input
 from addressbook import AddressBook
 
+
 def main():
     book = AddressBook()
     print("Welcome to the assistant bot!")
@@ -42,6 +43,7 @@ def main():
             print(birthdays(book))
         else:
             print("Invalid command.")
+
 
 if __name__ == "__main__":
     main()
